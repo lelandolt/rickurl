@@ -15,6 +15,7 @@ const playfair = Playfair_Display({
 })
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://rickurl.com"),
   title: "RickURL",
   description: "Sometimes it redirects. Sometimes it rickdirects.",
 }
